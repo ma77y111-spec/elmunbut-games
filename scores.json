@@ -470,5 +470,24 @@
     "winners": [
       "Discoveray"
     ]
+  },
+  {
+    "id": "smwyo6eclk0gsol",
+    "ts": 1795765104165,
+    "game": "Five Crowns",
+    "source": "manual",
+    "players": [
+      {
+        "name": "The Butler",
+        "score": 71
+      },
+      {
+        "name": "Drew",
+        "score": 51
+      }
+    ],
+    "winners": [
+      "Drew"
+    ]
   }
 ]
