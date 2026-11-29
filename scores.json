@@ -817,24 +817,5 @@
     "winners": [
       "Jarod"
     ]
-  },
-  {
-    "id": "smx1omgx8viooes",
-    "ts": 1795947252524,
-    "game": "Five Crowns",
-    "source": "manual",
-    "players": [
-      {
-        "name": "Matthew",
-        "score": 5
-      },
-      {
-        "name": "Audra",
-        "score": 4
-      }
-    ],
-    "winners": [
-      "Audra"
-    ]
   }
 ]
