@@ -674,5 +674,28 @@
     "winners": [
       "The Butler"
     ]
+  },
+  {
+    "id": "smx1gyfdinh1pjx",
+    "ts": 1795934373462,
+    "game": "Five Crowns",
+    "source": "manual",
+    "players": [
+      {
+        "name": "The Butler",
+        "score": 204
+      },
+      {
+        "name": "Jarod",
+        "score": 63
+      },
+      {
+        "name": "Laura",
+        "score": 120
+      }
+    ],
+    "winners": [
+      "Jarod"
+    ]
   }
 ]
