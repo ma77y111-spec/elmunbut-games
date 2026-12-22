@@ -1145,36 +1145,5 @@
     "winners": [
       "Matthew"
     ]
-  },
-  {
-    "id": "smxyizr71q37ysm",
-    "ts": 1797933178477,
-    "game": "Five Crowns",
-    "source": "manual",
-    "players": [
-      {
-        "name": "The Butler",
-        "score": 202
-      },
-      {
-        "name": "Siena",
-        "score": 140
-      },
-      {
-        "name": "Lori",
-        "score": 54
-      },
-      {
-        "name": "Dawn",
-        "score": 124
-      },
-      {
-        "name": "Ella",
-        "score": 173
-      }
-    ],
-    "winners": [
-      "Lori"
-    ]
   }
 ]
