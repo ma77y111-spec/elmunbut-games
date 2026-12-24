@@ -1147,37 +1147,6 @@
     ]
   },
   {
-    "id": "smxzy826ytyjyuv",
-    "ts": 1798019226394,
-    "game": "Five Crowns",
-    "source": "manual",
-    "players": [
-      {
-        "name": "The Butler",
-        "score": 181
-      },
-      {
-        "name": "Dawn",
-        "score": 214
-      },
-      {
-        "name": "Lori",
-        "score": 213
-      },
-      {
-        "name": "Ella",
-        "score": 171
-      },
-      {
-        "name": "Siena",
-        "score": 208
-      }
-    ],
-    "winners": [
-      "Ella"
-    ]
-  },
-  {
     "id": "smy1ez8kble3wdo",
     "ts": 1798107834395,
     "game": "Flip 7",
