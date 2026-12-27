@@ -1234,5 +1234,24 @@
     "winners": [
       "Audra"
     ]
+  },
+  {
+    "id": "smy6hqjfc6k6g4p",
+    "ts": 1798414798296,
+    "game": "Five Crowns",
+    "source": "manual",
+    "players": [
+      {
+        "name": "Matthew",
+        "score": 15
+      },
+      {
+        "name": "Audra",
+        "score": 108
+      }
+    ],
+    "winners": [
+      "Matthew"
+    ]
   }
 ]
