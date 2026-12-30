@@ -1272,5 +1272,24 @@
     "winners": [
       "Audra"
     ]
+  },
+  {
+    "id": "smy9n6thdeyy90o",
+    "ts": 1798605354433,
+    "game": "Five Crowns",
+    "source": "manual",
+    "players": [
+      {
+        "name": "Lori",
+        "score": 82
+      },
+      {
+        "name": "The Butler",
+        "score": 52
+      }
+    ],
+    "winners": [
+      "The Butler"
+    ]
   }
 ]
